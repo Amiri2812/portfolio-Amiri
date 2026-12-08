@@ -4,13 +4,13 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Abdelhadi Amiri | Élève ingénieur Data Science & IA — Stage PFE 2027</title>
-  <meta name="description" content="Abdelhadi Amiri, élève ingénieur en Data Science et IA (ENSA Fès), à la recherche d'un stage PFE 2027 : LLM, RAG, systèmes multi-agents, NLP, Machine Learning et Big Data." />
+  <meta name="description" content="Abdelhadi Amiri, élève ingénieur en Data Science et IA (ENSA Fès), à la recherche d'un stage PFE 2027 en Data Analytics, Data Science, Business Intelligence, Data Engineering ou Intelligence Artificielle." />
   <meta name="author" content="Abdelhadi Amiri" />
   <meta name="theme-color" content="#0f172a" />
   <link rel="canonical" href="https://amiri2812.github.io/portfolio-Amiri/" />
 
   <meta property="og:title" content="Abdelhadi Amiri — Data Science & IA · Stage PFE 2027" />
-  <meta property="og:description" content="Pipelines multi-agents LLM, systèmes RAG, Deep Learning et Big Data. Découvrez mes expériences et projets." />
+  <meta property="og:description" content="Analyse de données, Business Intelligence, Data Engineering, Machine Learning et IA. Découvrez mes expériences et projets." />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://amiri2812.github.io/portfolio-Amiri/" />
   <meta property="og:image" content="https://amiri2812.github.io/portfolio-Amiri/assets/images/preview.png" />
@@ -45,6 +45,88 @@
       border-radius: 50%;
       background: var(--primary);
       box-shadow: 0 0 0 4px color-mix(in srgb, var(--primary) 25%, transparent);
+    }
+
+    /* Sections compactes : compatible avec les deux thèmes. */
+    #about.section, #certifications.section {
+      padding-block: clamp(2.25rem, 4vw, 3.5rem);
+    }
+    #about .portfolio-compact, #certifications .portfolio-compact {
+      width: min(1080px, calc(100% - 2.5rem));
+      max-width: 1080px;
+      margin-inline: auto;
+      box-sizing: border-box;
+    }
+    #about .about-content {
+      width: 100%;
+      max-width: none;
+      margin: 0;
+    }
+    #about .about-content h2 { margin: 0 0 .8rem; font-size: clamp(1.5rem, 3vw, 2rem); }
+    #about .about-content > p:not(.eyebrow) { margin: 0 0 .7rem; line-height: 1.65; }
+    #about .stats-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: .8rem;
+      margin: 1.25rem 0 0;
+    }
+    #about .stats-grid article { padding: .9rem 1.1rem; min-height: 0; }
+    #about .stats-grid strong { font-size: clamp(1.5rem, 3vw, 2rem); }
+    #certifications .certifications-card {
+      width: 100%;
+      max-width: none;
+      margin: 0;
+      padding: clamp(1rem, 3vw, 1.65rem);
+      box-sizing: border-box;
+    }
+    #certifications .certifications-card h2 { margin: .3rem 0 1rem; font-size: clamp(1.45rem, 3vw, 1.9rem); }
+    #certifications .featured-cert {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: .5rem 1rem;
+      border: 1px solid var(--line);
+      border-left: 3px solid var(--primary);
+      border-radius: .65rem;
+      padding: .85rem 1rem;
+      margin: 0 0 1rem;
+    }
+    #certifications .featured-cert-copy { flex: 1 1 230px; min-width: 0; }
+    #certifications .featured-cert strong { display: block; color: var(--text); font-size: 1.08rem; }
+    #certifications .featured-cert p { margin: .2rem 0 0; font-size: .85rem; }
+    #certifications .cert-label { color: var(--primary); font-weight: 700; font-size: .75rem; }
+    #certifications .course-heading { font-size: .95rem; margin: 0 0 .5rem; }
+    #certifications .certifications-card .course-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: .35rem 1.25rem;
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+    #certifications .course-grid li {
+      display: block;
+      padding: .5rem 0;
+      margin: 0;
+      min-width: 0;
+      border-bottom: 1px solid var(--line);
+      font-size: .9rem;
+      line-height: 1.45;
+      color: var(--text);
+      text-align: left;
+      overflow-wrap: anywhere;
+    }
+    #certifications .languages { margin: 1.1rem 0 0; padding-top: .8rem; border-top: 1px solid var(--line); }
+    #certifications .languages h3 { font-size: .95rem; margin: 0 0 .5rem; }
+    #certifications .language-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .55rem; }
+    #certifications .language-grid p { display: flex; flex-direction: column; align-items: flex-start; gap: .15rem; margin: 0; font-size: .85rem; }
+    #certifications .language-grid p span { font-weight: 700; }
+    @media (max-width: 600px) {
+      #about .portfolio-compact, #certifications .portfolio-compact { width: calc(100% - 2rem); }
+      #about .stats-grid { grid-template-columns: 1fr; }
+      #certifications .certifications-card .course-grid { grid-template-columns: 1fr; }
+      #certifications .language-grid { grid-template-columns: 1fr; }
+      #certifications .language-grid p { flex-direction: row; flex-wrap: wrap; gap: .4rem; }
     }
   </style>
 
@@ -102,11 +184,11 @@
         <div class="hero-copy reveal">
           <p class="availability">Disponible pour un stage PFE 2027</p>
           <p class="eyebrow">Élève ingénieur · Data Science & IA</p>
-          <h1>Je conçois des systèmes <span>LLM, RAG et multi-agents</span> appliqués à des cas réels.</h1>
+          <h1>J'exploite les données pour <span>résoudre des problèmes concrets.</span></h1>
           <p class="hero-text">
-            Élève ingénieur à l'ENSA Fès, spécialisé en NLP, LLM, Machine Learning et Deep Learning.
-            J'ai conçu un pipeline multi-agent pour structurer des comptes rendus médicaux
-            et un chatbot RAG pour le tourisme.
+            Élève ingénieur en dernière année à l'ENSA Fès, avec des compétences en analyse de données,
+            Business Intelligence, Data Engineering, Machine Learning et intelligence artificielle.
+            Je développe des solutions allant de l'exploitation des données à la conception de systèmes intelligents.
           </p>
           <div class="hero-actions">
             <a class="btn btn-primary" href="#projects">Voir mes projets</a>
@@ -134,11 +216,11 @@
               decoding="async"
             />
             <div>
-              <p class="profile-role">Data Science · AI Engineering</p>
+              <p class="profile-role">Data Analytics · Data Science · AI</p>
               <h2>Abdelhadi Amiri</h2>
             </div>
             <div class="mini-stack">
-              <span>LLM</span><span>RAG</span><span>NLP</span><span>ML</span>
+              <span>Python</span><span>SQL</span><span>Power BI</span><span>ML / AI</span>
             </div>
             <div class="code-window">
               <div class="code-dots"><i></i><i></i><i></i></div>
@@ -151,35 +233,25 @@
 
     <!-- ================= À PROPOS ================= -->
     <section class="section section-soft" id="about">
-      <div class="about-content reveal">
-        <p>
-          Élève ingénieur en Science des Données et Intelligence Artificielle (ISDIA – ENSA Fès),
-          je développe des solutions basées sur les LLM, le Machine Learning, le Deep Learning,
-          le Big Data et le MLOps.
-        </p>
-
-        <p>
-          Mes projets couvrent l'extraction et la structuration de données médicales,
-          les systèmes RAG et multi-agents, les systèmes de recommandation, la Computer Vision, l'analyse distribuée
-          avec Apache Spark et la Business Intelligence. Je recherche un
-          <strong>stage de fin d'études (PFE) en 2027</strong> en IA, LLM ou Data Engineering.
-        </p>
-
-        <div class="stats-grid">
-          <article>
-            <strong>2</strong>
-            <span>Stages réalisés</span>
-          </article>
-
-          <article>
-            <strong>11</strong>
-            <span>Projets IA & Data</span>
-          </article>
-
-          <article>
-            <strong>10+</strong>
-            <span>Technologies pratiquées</span>
-          </article>
+      <div class="portfolio-compact">
+        <div class="about-content reveal">
+          <p class="eyebrow">À propos</p>
+          <h2>Un profil polyvalent en Data &amp; IA</h2>
+          <p>
+            Élève ingénieur en Science des Données et Intelligence Artificielle (ISDIA – ENSA Fès),
+            je m'intéresse à l'ensemble du cycle de la donnée : collecte, préparation, analyse,
+            visualisation, modélisation et déploiement.
+          </p>
+          <p>
+            Mes projets couvrent la Business Intelligence, le Data Engineering, le Machine Learning,
+            les systèmes de recommandation, la Computer Vision et les LLM. Je recherche un
+            <strong>stage PFE de 6 mois en 2027</strong> dans les métiers de la Data et de l'IA.
+          </p>
+          <div class="stats-grid">
+            <article><strong>2</strong><span>Stages réalisés</span></article>
+            <article><strong>11</strong><span>Projets IA &amp; Data</span></article>
+            <article><strong>10+</strong><span>Technologies pratiquées</span></article>
+          </div>
         </div>
       </div>
     </section>
@@ -245,11 +317,10 @@
 
         <div class="section-heading narrow reveal">
           <p class="eyebrow">Sélection</p>
-          <h2>Des projets couvrant l'IA, le Big Data et l'ingénierie logicielle.</h2>
+          <h2>Des projets en Data, Business Intelligence et IA.</h2>
           <p>
-            Une sélection de réalisations mettant en pratique les LLM, le Deep Learning,
-            les systèmes de recommandation, Apache Spark, la Business Intelligence
-            et les systèmes multi-agents.
+            Une sélection de réalisations en analyse de données, Business Intelligence,
+            Data Engineering, Machine Learning, systèmes de recommandation et IA générative.
           </p>
         </div>
 
@@ -289,8 +360,8 @@
             <div class="tag-list">
               <span>LLM</span><span>RAG</span><span>Embeddings</span><span>Hugging Face</span><span>FastAPI</span><span>MySQL</span>
             </div>
-            <!-- Décommente et remplace NOM_DU_REPO quand le dépôt est public :
-            <a class="project-link" href="https://github.com/Amiri2812/NOM_DU_REPO" target="_blank" rel="noopener noreferrer" aria-label="Voir le projet Mar7ba Bik sur GitHub">Voir le projet sur GitHub ↗</a> -->
+            <!-- URL PROVISOIRE : remplacer par le lien GitHub réel du projet. -->
+            <a class="project-link" href="https://mar7babik.com" target="_blank" rel="noopener noreferrer">Voir le projet sur GitHub ↗</a>
           </article>
 
           <!-- 03 -->
@@ -322,7 +393,8 @@
             <div class="tag-list">
               <span>LLM</span><span>Optimisation de contexte</span><span>Prompt Engineering</span><span>Python</span>
             </div>
-            <!-- <a class="project-link" href="https://github.com/Amiri2812/NOM_DU_REPO" target="_blank" rel="noopener noreferrer" aria-label="Voir le projet Token Saver sur GitHub">Voir le projet sur GitHub ↗</a> -->
+            <!-- URL PROVISOIRE : remplacer par le lien GitHub réel du projet. -->
+            <a class="project-link" href="https://github.com/Amiri2812/REMPLACER_TOKEN_SAVER" target="_blank" rel="noopener noreferrer">Voir le projet sur GitHub ↗</a>
           </article>
 
           <!-- 05 -->
@@ -350,7 +422,7 @@
           <article class="project-card reveal">
             <div class="project-number">06</div>
             <div class="project-icon" aria-hidden="true">▥</div>
-            <h3>Data Warehouse & Business Intelligence</h3>
+            <h3>SNCF — Data Warehouse &amp; Business Intelligence</h3>
             <p>
               Pipeline ETL avec Talend (données ferroviaires SNCF vers SQL Server),
               Data Warehouse en étoile et tableaux de bord Power BI avec mesures DAX.
@@ -374,6 +446,8 @@
             <div class="tag-list">
               <span>Python</span><span>ETL</span><span>SQL Server</span><span>Data Warehouse</span><span>Power BI</span><span>DAX</span><span>Power Query</span>
             </div>
+            <!-- URL PROVISOIRE : remplacer par le lien GitHub réel du projet. -->
+            <a class="project-link" href="https://github.com/Amiri2812/REMPLACER_SUPPLYCHAIN360" target="_blank" rel="noopener noreferrer">Voir le projet sur GitHub ↗</a>
           </article>
 
           <!-- 08 -->
@@ -432,6 +506,8 @@
             <div class="tag-list">
               <span>Python</span><span>Pandas</span><span>EDA</span><span>Matplotlib</span><span>Seaborn</span>
             </div>
+            <!-- URL PROVISOIRE : remplacer par le lien GitHub réel du projet. -->
+            <a class="project-link" href="https://spotify_site.com" target="_blank" rel="noopener noreferrer">Voir le projet sur GitHub ↗</a>
           </article>
 
         </div>
@@ -512,50 +588,43 @@
       </div>
     </section>
 
-    <!-- ================= FORMATION ================= -->
-  <aside class="certifications-card reveal">
-  <p class="eyebrow">Certifications · 2025/2026</p>
-  <h2>Apprentissage continu</h2>
+    <!-- ================= CERTIFICATIONS ================= -->
+    <section class="section section-soft" id="certifications">
+      <div class="portfolio-compact">
+        <aside class="certifications-card reveal">
+          <p class="eyebrow">Certifications · DataCamp</p>
+          <h2>Apprentissage continu</h2>
 
-  <ul>
-    <li>
-      <strong>DataCamp</strong>
-      <span>Machine Learning supervisé et non supervisé</span>
-    </li>
+          <div class="featured-cert">
+            <div class="featured-cert-copy">
+              <strong>Associate Data Scientist</strong>
+              <p>DataCamp · Obtenue le 3 novembre 2026</p>
+            </div>
+            <span class="cert-label">Certification professionnelle</span>
+          </div>
 
-    <li>
-      <strong>DataCamp</strong>
-      <span>Introduction aux LLM</span>
-    </li>
+          <h3 class="course-heading">Certificats de cours · DataCamp</h3>
+          <ul class="course-grid">
+            <li>Developing LLM Applications with LangChain</li>
+            <li>Graph RAG with LangChain and Neo4j</li>
+            <li>Intro to LLMs in Python</li>
+            <li>MLOps Concepts</li>
+            <li>MLOps Deployment and Life Cycling</li>
+            <li>Supervised Learning with scikit-learn</li>
+            <li>Web Scraping in Python</li>
+          </ul>
 
-    <li>
-      <strong>DataCamp</strong>
-      <span>Graph RAG avec LangChain et Neo4j</span>
-    </li>
-
-    <li>
-      <strong>DataCamp</strong>
-      <span>MLOps Concepts</span>
-    </li>
-
-    <li>
-      <strong>AWS Academy</strong>
-      <span>Introduction to AWS IAM</span>
-    </li>
-
-    <li>
-      <strong>Oracle Academy</strong>
-      <span>Data Modeling</span>
-    </li>
-  </ul>
-
-  <div class="languages">
-    <h3>Langues</h3>
-    <p><span>Arabe</span> Langue maternelle</p>
-    <p><span>Français</span> Courant</p>
-    <p><span>Anglais</span> Courant</p>
-  </div>
-</aside>
+          <div class="languages">
+            <h3>Langues</h3>
+            <div class="language-grid">
+              <p><span>Arabe</span> Langue maternelle</p>
+              <p><span>Français</span> Courant</p>
+              <p><span>Anglais</span> Courant</p>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
 
     <!-- ================= CONTACT ================= -->
     <section class="section contact-section" id="contact">
@@ -563,10 +632,10 @@
 
         <div class="contact-intro">
           <p class="eyebrow">Contact</p>
-          <h2>Construisons une solution intelligente ensemble.</h2>
+          <h2>Valorisons les données ensemble.</h2>
           <p>
-            Je recherche un stage PFE 2027 en Data Science, LLM / AI Engineering
-            ou Data Engineering. N'hésitez pas à m'écrire.
+            Je recherche un stage PFE 2027 en Data Analytics, Business Intelligence, Data Science,
+            Data Engineering ou AI Engineering. N'hésitez pas à m'écrire.
           </p>
 
           <div class="contact-details">
